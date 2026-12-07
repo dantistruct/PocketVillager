@@ -20,8 +20,8 @@
 ### Automated Villager Breeder & Iron Golem Spawner GUIs
 ![Villager and Iron Golem Spawners](docs/media/03_spawner_guis_showcase.png)
 
-### Custom Minecraft Profession Outfits & Inventory Sprites
-![Custom Profession Outfits and Inventory Sprites](docs/media/04_profession_sprites_showcase.png)
+### Villager Job Blocks
+![Villager Job Blocks](docs/media/04_profession_sprites_showcase.png)
 
 ---
 
@@ -33,14 +33,15 @@
   - **Shift + Right-Click** any vanilla or modded villager workstation (Lectern, Fletching Table, Blast Furnace, Composter, etc.) to capture it into the crate.
   - **Shift + Right-Click** (or Right-Click) any adult villager to capture them into the crate.
   - Unlocked novice villagers automatically adopt the workstation's profession, while leveled/traded villagers keep their locked profession, XP, level badge, and trades intact.
-- **In-World Trading & Bulk Shift-Click**:
+- **In-World Trading**:
   - Right-click any face of a placed Villager Crate (with any item in hand or empty hand) to open the vanilla trading UI.
-  - Supports full Shift+Click bulk stack trading, cured-villager / Hero of the Village discounts, and twice-daily restocking (`08:00` / `2000t` and `14:00` / `8000t`).
+- **In-Game Guide (`VillagerCrate: Handbook`)**:
+  - Automatically given to new players on first spawn (and after death only when `keepInventory` is disabled), with live controls that automatically match your current keyboard or controller bindings!
 - **Live Trade Restock Cooldown Timer**:
   - Whenever any trade is out of stock, a sleek countdown banner appears on the trading screen showing both **real-time (`M:SS`)** and **exact ticks remaining**, locked trade count, and a live progress bar. Trades unlock live when the timer hits `0:00`.
-- **Profession-Specific Inventory Artwork**:
+- **Villager Job Blocks**:
   - Empty crates display as clean transparent oak-and-glass crates.
-  - Populated crates and extracted handheld villagers (`Villager`) render custom 64×64 Minecraft-styled pixel art showing each villager's exact job outfit (all 14 vanilla professions + unemployed).
+  - Populated crates display custom 64×64 Minecraft-styled pixel art showing each villager's exact job outfit (all 14 vanilla professions + unemployed).
 - **Handheld Villager Extraction**:
   - **Shift + Right-Click** a placed single-villager crate with an empty main hand to extract the villager into your hand while leaving the workstation crate in place. Right-click the ground to release the villager back into the world, or right-click an empty crate to deposit them.
 

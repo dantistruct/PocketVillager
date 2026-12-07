@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1] - 2026-12-07
+
+### Added
+- **In-Game Guide Book (`VillagerCrate: Handbook`)**:
+  - 7-page handbook explaining crafting, capturing, trading, spawner crates, iron golem spawners, and hopper automation.
+  - Uses native dynamic keybinds (`Component.keybind`) so controls automatically match each player's current keyboard remaps or controller settings.
+  - Automatically given to new players on first spawn, and re-given after death **only** when `keepInventory` is disabled (`false`). Also available in the Villager Crates Creative tab.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added

@@ -6,9 +6,12 @@ import com.villagercrates.item.VillagerCrateItem;
 import com.villagercrates.item.VillagerHoldingItem;
 import com.villagercrates.menu.GolemSpawnerMenu;
 import com.villagercrates.menu.VillagerSpawnerMenu;
+import com.villagercrates.util.VillagerCrateHandbook;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -85,6 +88,7 @@ public class VillagerCrates implements ModInitializer {
             .displayItems((parameters, output) -> {
                 output.accept(VILLAGER_CRATE_ITEM);
                 output.accept(VILLAGER_HOLDING_ITEM);
+                output.accept(VillagerCrateHandbook.createHandbook());
             })
             .build();
 
@@ -136,5 +140,11 @@ public class VillagerCrates implements ModInitializer {
             }
             return InteractionResult.PASS;
         });
+
+        // Give "VillagerCrate: Handbook" on first spawn, and after death only when keepInventory is false
+        ServerPlayConnectionEvents.JOIN.register((handler, sender, server) ->
+                VillagerCrateHandbook.onPlayerJoin(handler.getPlayer()));
+
+        ServerPlayerEvents.AFTER_RESPAWN.register(VillagerCrateHandbook::onPlayerRespawn);
     }
 }
