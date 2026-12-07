@@ -1,6 +1,21 @@
 # Villager Crates (PocketVillager)
 
+![Villager Crates Hero Banner](docs/media/01_hero_banner.png)
+
 **Villager Crates** is a Minecraft **26.3 (Fabric)** mod that lets you capture villagers, workstations, and iron golems into compact, decorative glass display crates — complete with full in-world trading, live restock cooldown timers, villager breeding, iron ore spawners, hopper automation, and profession-specific inventory sprites.
+
+---
+
+## Gallery & In-Game Showcase
+
+### Compact In-World Trading Hall
+![In-World Trading Hall Showcase](docs/media/02_trading_hall_showcase.png)
+
+### Automated Villager Breeder & Iron Golem Spawner GUIs
+![Villager and Iron Golem Spawners](docs/media/03_spawner_guis_showcase.png)
+
+### Custom Minecraft Profession Outfits & Inventory Sprites
+![Custom Profession Outfits and Inventory Sprites](docs/media/04_profession_sprites_showcase.png)
 
 ---
 
