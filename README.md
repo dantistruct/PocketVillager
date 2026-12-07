@@ -2,6 +2,12 @@
 
 ![Villager Crates Hero Banner](docs/media/01_hero_banner.png)
 
+<p align="center">
+  <a href="https://ko-fi.com/psychomantys">
+    <img src="docs/media/kofi_button.png" alt="You can buy me a ko-fi!" width="460" />
+  </a>
+</p>
+
 **Villager Crates** is a Minecraft **26.3 (Fabric)** mod that lets you capture villagers, workstations, and iron golems into compact, decorative glass display crates — complete with full in-world trading, live restock cooldown timers, villager breeding, iron ore spawners, hopper automation, and profession-specific inventory sprites.
 
 ---
@@ -98,6 +104,14 @@ Requires **Java 25** (JDK 25).
 ```
 
 The compiled mod JAR will be output to `build/libs/villagercrates-<version>.jar`.
+
+---
+
+## Support
+
+If you enjoy **Villager Crates** and want to support future updates:
+
+[![You can buy me a ko-fi!](docs/media/kofi_button.png)](https://ko-fi.com/psychomantys)
 
 ---
 
