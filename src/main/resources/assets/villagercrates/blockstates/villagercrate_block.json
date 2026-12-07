@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,golem=false": {
+      "model": "villagercrates:block/villagercrate_block"
+    },
+    "facing=east,golem=false": {
+      "model": "villagercrates:block/villagercrate_block",
+      "y": 90
+    },
+    "facing=south,golem=false": {
+      "model": "villagercrates:block/villagercrate_block",
+      "y": 180
+    },
+    "facing=west,golem=false": {
+      "model": "villagercrates:block/villagercrate_block",
+      "y": 270
+    },
+    "facing=north,golem=true": {
+      "model": "villagercrates:block/golemcrate_block"
+    },
+    "facing=east,golem=true": {
+      "model": "villagercrates:block/golemcrate_block",
+      "y": 90
+    },
+    "facing=south,golem=true": {
+      "model": "villagercrates:block/golemcrate_block",
+      "y": 180
+    },
+    "facing=west,golem=true": {
+      "model": "villagercrates:block/golemcrate_block",
+      "y": 270
+    }
+  }
+}

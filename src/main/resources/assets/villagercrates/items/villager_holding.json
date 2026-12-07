@@ -1,0 +1,110 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "holding_armorer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_armorer"
+        }
+      },
+      {
+        "when": "holding_butcher",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_butcher"
+        }
+      },
+      {
+        "when": "holding_cartographer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_cartographer"
+        }
+      },
+      {
+        "when": "holding_cleric",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_cleric"
+        }
+      },
+      {
+        "when": "holding_farmer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_farmer"
+        }
+      },
+      {
+        "when": "holding_fisherman",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_fisherman"
+        }
+      },
+      {
+        "when": "holding_fletcher",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_fletcher"
+        }
+      },
+      {
+        "when": "holding_leatherworker",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_leatherworker"
+        }
+      },
+      {
+        "when": "holding_librarian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_librarian"
+        }
+      },
+      {
+        "when": "holding_mason",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_mason"
+        }
+      },
+      {
+        "when": "holding_shepherd",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_shepherd"
+        }
+      },
+      {
+        "when": "holding_toolsmith",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_toolsmith"
+        }
+      },
+      {
+        "when": "holding_weaponsmith",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_weaponsmith"
+        }
+      },
+      {
+        "when": "holding_nitwit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villager_holding_nitwit"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "villagercrates:item/villager_holding"
+    }
+  }
+}

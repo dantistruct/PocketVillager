@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G G",
+    " B ",
+    "G G"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "#minecraft:beds"
+  },
+  "result": {
+    "id": "villagercrates:villagercrate_block",
+    "count": 1
+  }
+}

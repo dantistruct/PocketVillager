@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "villagercrates:item/villagercrate_with_villager_mason"
+  }
+}

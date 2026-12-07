@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "villagercrates",
+  "version": "${version}",
+  "name": "Villager Crates",
+  "description": "Capture villagers, workstations, and iron golems into decorative glass display crates with in-world trading, live restock timers, villager breeding, and iron ore generation.",
+  "authors": [
+    "Keon (dantistruct)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/dantistruct/PocketVillager",
+    "sources": "https://github.com/dantistruct/PocketVillager",
+    "issues": "https://github.com/dantistruct/PocketVillager/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/villagercrates/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.villagercrates.VillagerCrates"
+    ],
+    "client": [
+      "com.villagercrates.client.VillagerCratesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.3"
+  }
+}

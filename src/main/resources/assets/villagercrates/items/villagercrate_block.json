@@ -1,0 +1,138 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "villager",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager"
+        }
+      },
+      {
+        "when": "spawner",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_spawner"
+        }
+      },
+      {
+        "when": "cobblestone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/golemcrate_block"
+        }
+      },
+      {
+        "when": "golem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/golemcrate_with_golem"
+        }
+      },
+      {
+        "when": "villager_armorer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_armorer"
+        }
+      },
+      {
+        "when": "villager_butcher",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_butcher"
+        }
+      },
+      {
+        "when": "villager_cartographer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_cartographer"
+        }
+      },
+      {
+        "when": "villager_cleric",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_cleric"
+        }
+      },
+      {
+        "when": "villager_farmer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_farmer"
+        }
+      },
+      {
+        "when": "villager_fisherman",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_fisherman"
+        }
+      },
+      {
+        "when": "villager_fletcher",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_fletcher"
+        }
+      },
+      {
+        "when": "villager_leatherworker",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_leatherworker"
+        }
+      },
+      {
+        "when": "villager_librarian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_librarian"
+        }
+      },
+      {
+        "when": "villager_mason",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_mason"
+        }
+      },
+      {
+        "when": "villager_shepherd",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_shepherd"
+        }
+      },
+      {
+        "when": "villager_toolsmith",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_toolsmith"
+        }
+      },
+      {
+        "when": "villager_weaponsmith",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_weaponsmith"
+        }
+      },
+      {
+        "when": "villager_nitwit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "villagercrates:item/villagercrate_with_villager_nitwit"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "villagercrates:item/villagercrate_empty"
+    }
+  }
+}

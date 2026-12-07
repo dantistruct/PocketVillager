@@ -1,0 +1,17 @@
+# Changelog
+
+## [1.0.0] - 2026-12-06
+
+### Added
+- **Villager Crates**: Craftable glass display crates (`4 Glass + 1 Bed`) supporting dynamic capture of adult villagers and vanilla/modded workstations.
+- **In-World Trading & Bulk Shift-Click**: Full vanilla trading screen with `CrateMerchantMenu` support for Shift+Click bulk stack trading, cured-villager / Hero of the Village discounts, and twice-daily restocking (`08:00` and `14:00`).
+- **Live Trade Restock Cooldown Timer**: Real-time `M:SS` + exact tick countdown banner, progress bar, and hover breakdown tooltip inside the trading screen whenever trades are out of stock.
+- **Villager Spawner Crates**: Capture 2 villagers in a bed crate to breed 1 villager every 10 minutes using Bread, Carrots, Potatoes, or Beetroots.
+- **Iron Golem Spawner Crates**: Reinforce an empty crate with Cobblestone to capture an Iron Golem and generate 5 Iron Ore every 3 minutes using furnace fuel, complete with in-world 3D gauges.
+- **Profession-Specific Inventory Artwork**: Crisp 64×64 Minecraft pixel-art sprites for empty crates, spawners, golem crates, and all 14 vanilla villager profession outfits (both in crates and handheld).
+- **Hopper & Comparator Automation**: `WorldlyContainer` support for top/side fuel input, bottom output + empty bucket extraction, and Redstone Comparator signal output.
+
+### Fixed & Hardened
+- Plugged multiplayer trading-screen extraction dupes, spawner-splitting exploits, stacked-item capture dupes, Creative empty-crate drop spam, explosion crate deletion, and profession-lock bypasses.
+- Sanitized captured entity NBT (UUID, sleeping state, leads, passengers) to prevent duplicate UUID rejections and ceiling suffocation.
+- Added `UseBlockCallback` handling so offhand shields/totems never block Shift+Right-Click extraction or pickup.
