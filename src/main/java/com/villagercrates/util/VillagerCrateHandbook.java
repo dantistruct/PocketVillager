@@ -28,7 +28,17 @@ public final class VillagerCrateHandbook {
     public static final String PLAYER_RECEIVED_TAG = "villagercrates_handbook_given";
     public static final String ITEM_MARKER_KEY = "VillagerCrateHandbook";
 
+    private static volatile Runnable clientOpenHandler = () -> {};
+
     private VillagerCrateHandbook() {}
+
+    public static void setClientOpenHandler(Runnable handler) {
+        clientOpenHandler = handler != null ? handler : () -> {};
+    }
+
+    public static void openClientScreen() {
+        clientOpenHandler.run();
+    }
 
     private static MutableComponent key(String keybind) {
         return Component.literal("[").withStyle(ChatFormatting.DARK_AQUA, ChatFormatting.BOLD)
@@ -55,13 +65,10 @@ public final class VillagerCrateHandbook {
     public static ItemStack createHandbook() {
         ItemStack book = new ItemStack(Items.WRITTEN_BOOK);
 
-        // Page 1: Welcome & Crafting
+        // Page 1: Welcome (lectern fallback)
         Component page1 = Component.empty()
                 .append(heading("VillagerCrate:\nHandbook"))
-                .append(body("Capture villagers, workstations, and iron golems into compact glass display crates!\n\n"))
-                .append(label("Crafting Recipe:\n"))
-                .append(body("4 Glass (corners)\n+ 1 Bed (center)\n\n"))
-                .append(note("Controls below automatically match your current keyboard or controller bindings."));
+                .append(body("Welcome to VillagerCrates, where you can have your villagers easily stored and ready to trade!"));
 
         // Page 2: Capturing Workstations & Villagers
         Component page2 = Component.empty()

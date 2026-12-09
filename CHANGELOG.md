@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.2] - 2026-12-09
+
+### Changed
+- **Redesigned `VillagerCrate: Handbook` (2-Page Open-Book UI)**:
+  - Upgraded from a single-page vanilla written book to a custom **2-page open-book spread** built directly from authentic vanilla Minecraft `book.png` pixel art.
+  - Added a dedicated **Introductory Page** featuring the Villager Crates pixel-art logo and welcome message, paired with a clickable **Table of Contents** and controls legend.
+  - Replaced plain keybind text with **1:1 Minecraft pixel-art visual control indicators** (white mouse icons with orange left/right/scroll highlights and beveled pixel-art keyboard keycaps using native Minecraft font) that dynamically reflect your current keybindings.
+  - Replaced text crafting instructions with a live **vanilla 3×3 Crafting Table UI** displaying 4 Glass corners, cycling dyed Beds (`#minecraft:beds`), and the Villager Crate output with interactive item hover tooltips.
+  - Added **1:1 isometric Minecraft pixel-art automation diagrams** for both Villager Breeder and Iron Golem Spawner crates with live cycling input/output item overlays and Redstone Comparator tooltips.
+  - Removed the truncated `"Controls below automatically match your current..."` note.
+
 ## [1.0.1] - 2026-12-07
 
 ### Added

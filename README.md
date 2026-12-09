@@ -36,7 +36,7 @@
 - **In-World Trading**:
   - Right-click any face of a placed Villager Crate (with any item in hand or empty hand) to open the vanilla trading UI.
 - **In-Game Guide (`VillagerCrate: Handbook`)**:
-  - Automatically given to new players on first spawn (and after death only when `keepInventory` is disabled), with live controls that automatically match your current keyboard or controller bindings!
+  - Custom 2-page open-book Minecraft UI with an introductory logo page, clickable Table of Contents, visual mouse & keycap control icons, live 3×3 crafting recipe grid, and isometric hopper/comparator automation diagrams. Automatically given to new players on first spawn (and after death only when `keepInventory` is disabled).
 - **Live Trade Restock Cooldown Timer**:
   - Whenever any trade is out of stock, a sleek countdown banner appears on the trading screen showing both **real-time (`M:SS`)** and **exact ticks remaining**, locked trade count, and a live progress bar. Trades unlock live when the timer hits `0:00`.
 - **Villager Job Blocks**:

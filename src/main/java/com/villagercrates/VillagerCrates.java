@@ -11,6 +11,7 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
+import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
@@ -137,6 +138,18 @@ public class VillagerCrates implements ModInitializer {
                 if (be instanceof VillagerCrateBlockEntity crateBe && !crateBe.isRemoved()) {
                     return VILLAGER_CRATE_BLOCK.handleSneakEmptyMainHand(level, pos, player, crateBe);
                 }
+            }
+            return InteractionResult.PASS;
+        });
+
+        // Open custom 2-page open-book handbook screen when right-clicking VillagerCrate: Handbook
+        UseItemCallback.EVENT.register((player, level, hand) -> {
+            ItemStack stack = player.getItemInHand(hand);
+            if (VillagerCrateHandbook.isHandbook(stack)) {
+                if (level.isClientSide()) {
+                    VillagerCrateHandbook.openClientScreen();
+                }
+                return InteractionResult.SUCCESS;
             }
             return InteractionResult.PASS;
         });
